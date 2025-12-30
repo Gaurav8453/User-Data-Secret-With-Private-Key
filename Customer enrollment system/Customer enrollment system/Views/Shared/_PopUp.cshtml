@@ -1,0 +1,11 @@
+﻿<form id="secretForm" method="Get" asp-action="InsertOrUpdate" asp-controller="Customer">
+    <input type="hidden" id="id" name="id" value="@ViewBag.Id" />
+    <div class="form-group">
+        <label for="secretKey">Enter your secret ID</label>
+        <input type="text" id="secretKey" name="secretKey" class="form-control" placeholder="Enter your secret ID" />
+    </div>
+    <div class="modal-footer no-padding-right">
+        <button type="button" class="btn" data-dismiss="modal">Cancel</button>
+        <button type="submit" id="btncustomfilter" class="btn btn-sm btn-primary">Save</button>
+    </div>
+</form>
